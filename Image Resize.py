@@ -6,7 +6,7 @@ cv2.imshow("proccessed image",resize_image)
 key = cv2.waitKey(0)
 if key == ord("s"):
     cv2.imwrite("images.jpg",resize_image)
-    print("Image Saved")
+    print("Gray Image Saved")
 else:
     print("Image Not Saved")
 cv2.destroyAllWindows()
